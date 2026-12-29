@@ -472,7 +472,7 @@ function song(n){
 }
 
 /* ---- Onglet Objectif concert 21 juin 2027 ---- */
-const OBJ=[["Supersonic",4],["Champagne Supernova",4],["Little by Little",4],["Wonderwall",4],["Don't Look Back in Anger",3],["One",3],["Sunday Bloody Sunday",3],["Losing My Religion",3],["Stand By Me",3],["Wet Sand",3],["Scar Tissue",3],["Under the Bridge",3],["Sick Love",2],["Dani California",2]];
+const OBJ=[["Supersonic",4],["Champagne Supernova",4],["Basket Case",3],["Little by Little",4],["Wonderwall",4],["Don't Look Back in Anger",3],["One",3],["Sunday Bloody Sunday",3],["Losing My Religion",3],["Stand By Me",3],["Wet Sand",3],["Scar Tissue",3],["Under the Bridge",3],["Sick Love",2],["Dani California",2]];
 const OBK="sbc-objectif";let OB={};try{OB=JSON.parse(localStorage.getItem(OBK)||"{}")}catch(e){}OB.done=OB.done||{};OB.skip=OB.skip||[];
 const obSave=()=>{try{localStorage.setItem(OBK,JSON.stringify(OB))}catch(e){}};
 const oIso=d=>d.toISOString().slice(0,10);
